@@ -132,4 +132,4 @@ This project is licensed under the MIT License.
 
 ## Contact
 
-For queries or contributions, please open an issue or contact [your-email@example.com](mailto:your-email@example.com).
+For queries or contributions, please open an issue or contact [your-email@example.com](mailto:kpraveen1116@gmail.com).

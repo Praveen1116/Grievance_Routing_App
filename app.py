@@ -2,6 +2,7 @@ from fastapi import FastAPI, Form
 from fastapi.responses import HTMLResponse
 import torch
 from transformers import T5Tokenizer, T5ForConditionalGeneration
+import uvicorn
 
 # Load model
 MODEL_PATH = "model"
@@ -142,6 +143,10 @@ def home():
     </body>
     </html>
     """
+
+
+if __name__ == "__main__":
+    uvicorn.run("app:app", host="127.0.0.1", port=8000, reload=True)
 
 # PREDICTION PAGE
 @app.post("/predict", response_class=HTMLResponse)
